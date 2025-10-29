@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Շինարարական Խանութներ — Հայաստանը (Մեծ Ցուցակ)</title>
+
+  <!-- Leaflet -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+  <!-- Մեր CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🏗️ Հայաստանի Շինարարական Խանութներ (Հովման շին )</h1>
+    <p class="subtitle">Ընտրեք խանութ՝ մանրամասներ և հեռավորություն (կարգավորել/ճշտել կոորդինատները՝ ըստ ցանկության)</p>
+  </header>
+
+  <div id="controls">
+    <input id="search" placeholder="Որոնել խանութ ըստ անունի…" />
+    <button id="nearestBtn">Գտնել ամենամոտը</button>
+  </div>
+
+  <div id="map"></div>
+
+  <aside id="list">
+    <h2>Խանութների ցանկ (<span id="count"></span>)</h2>
+    <ul id="storesList"></ul>
+  </aside>
+
+  <!-- Մեր JS -->
+  <script src="script.js"></script>
+</body>
+</html>
